@@ -21,7 +21,7 @@ Reach me through the links below
 **Languages**
 
 <a href="https://github.com/DauphinDM/nife">
-  <img src="https://img.shields.io/badge/nife-181717.svg?style=for-the-badge&logo=github&logoColor=white" alt="nife" />
+  <img src="https://img.shields.io/badge/nife-007BFF.svg?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MCA1MCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTAgMlEwIDAgMiAwSDE0VjEzTDI3IDBIMzZMNTAgMTRWNDhRNTAgNTAgNDggNTBIMzZWMTRIMTRWNTBIMlEwIDUwIDAgNDhWMjdMMTMgMTRIMFoiLz48L3N2Zz4g" alt="nife" />
 </a>
 
 <img src="https://img.shields.io/badge/C%23-239120.svg?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
