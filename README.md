@@ -44,14 +44,17 @@ Reach me through the links below
 
 ## Featured Projects
 
-<a href="https://github.com/DauphinDM/snobble-Discord-Server-Bot">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=DauphinDM&repo=snobble-Discord-Server-Bot&theme=dark&hide_border=true" alt="snobble-Discord-Server-Bot" />
+<a href="https://github.com/DauphinDM/nife">
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=DauphinDM&repo=nife&theme=dark&hide_border=true" alt="nife" />
+</a>
+<a href="https://github.com/DauphinDM/arc-nife">
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=DauphinDM&repo=arc-nife&theme=dark&hide_border=true" alt="arc-nife" />
 </a>
 <a href="https://github.com/DauphinDM/GoDAT">
   <img src="https://github-stats-extended.vercel.app/api/pin/?username=DauphinDM&repo=GoDAT&theme=dark&hide_border=true" alt="GoDAT" />
 </a>
-<a href="https://github.com/DauphinDM/PriceCalculator">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=DauphinDM&repo=PriceCalculator&theme=dark&hide_border=true" alt="PriceCalculator" />
+<a href="https://github.com/DauphinDM/snobble-Discord-Server-Bot">
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=DauphinDM&repo=snobble-Discord-Server-Bot&theme=dark&hide_border=true" alt="snobble-Discord-Server-Bot" />
 </a>
 
 ---
