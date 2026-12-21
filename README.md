@@ -20,6 +20,10 @@ Reach me through the links below
 
 **Languages**
 
+<a href="https://github.com/DauphinDM/nife">
+  <img src="https://img.shields.io/badge/nife-181717.svg?style=for-the-badge&logo=github&logoColor=white" alt="nife" />
+</a>
+
 <img src="https://img.shields.io/badge/C%23-239120.svg?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
 <img src="https://img.shields.io/badge/Rust-000000.svg?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
 <img src="https://img.shields.io/badge/HTML5-E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
