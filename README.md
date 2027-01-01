@@ -53,13 +53,10 @@ Creator of the **Nife** programming language and maintainer of [The Nife Foundat
   </tr>
 </table>
 
-</div>
-
 <div align="center">
 
-<a href="https://github.com/nife-foundation/nife"><img src="assets/nife-skillicon-icon.svg" alt="Nife" width="48" height="48"></a>
-<img src="https://skillicons.dev/icons?i=rust,cs,html,css,js,php&theme=dark" alt="Languages">
-
-<img src="https://skillicons.dev/icons?i=tailwind,vs,vscode,git&theme=dark" alt="Tools">
+<a href="https://github.com/nife-foundation/nife"><img src="assets/nife-skillicon-icon.svg" alt="Nife" width="40" height="40"></a>
+<img src="https://skillicons.dev/icons?i=rust,cs,html,css,js,php&theme=dark" alt="Languages" height="40">
+<img src="https://skillicons.dev/icons?i=tailwind,vs,vscode,git&theme=dark" alt="Tools" height="40">
 
 </div>
