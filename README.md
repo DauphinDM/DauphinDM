@@ -1,10 +1,9 @@
 <div align="center">
 
-<a href="https://github.com/DauphinDM"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-1e1e2e?style=flat-square&logo=github&logoColor=cdd6f4"></a>
-<a href="https://github.com/nife-foundation"><img alt="Nife Foundation" src="https://img.shields.io/badge/nife--foundation-007BFF?style=flat-square&logo=github&logoColor=white"></a>
-<a href="#"><img alt="Discord" src="https://img.shields.io/badge/%40snobbledobble-313244?style=flat-square&logo=discord&logoColor=cdd6f4"></a>
+<a href="https://github.com/nife-foundation"><img alt="Nife Foundation" src="https://img.shields.io/badge/Nife Foundation-007BFF?style=for-the-badge&logo=github&logoColor=white"></a>
+<a href="#"><img alt="Discord" src="https://img.shields.io/badge/%40SNOBBLEDOBBLE-313244?style=for-the-badge&logo=discord&logoColor=cdd6f4"></a>
 
-<br /><br />
+<br />
 
 <img alt="Dauphin de Moulin" src="assets/header.svg" width="100%">
 
