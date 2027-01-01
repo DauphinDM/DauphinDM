@@ -12,7 +12,7 @@
 
 <br />
 
-Student developer from Belgium focused on low-level systems programming in **Rust** and application development in **C#**. Creator of the **Nife** programming language and maintainer of [nife-foundation](https://github.com/nife-foundation).
+Creator of the **Nife** programming language and maintainer of [The Nife Foundation](https://github.com/nife-foundation). And student developer from Belgium focused on low-level systems programming in **Rust** and application development in **C#** and now **Nife** too.
 
 <br />
 
