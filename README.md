@@ -6,7 +6,7 @@
 
 <br /><br />
 
-<img alt="Dauphin de Moulin" src="assets/banner_img.png" width="100%">
+<img alt="Dauphin de Moulin" src="assets/header.svg" width="100%">
 
 </div>
 
