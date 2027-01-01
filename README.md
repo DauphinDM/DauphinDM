@@ -1,79 +1,64 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=150&section=header&text=Dauphin%20de%20Moulin&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Student%20Developer%20%7C%20Belgium&descAlignY=55&descSize=18" alt="Header Banner" />
+<a href="https://github.com/DauphinDM"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-1e1e2e?style=flat-square&logo=github&logoColor=cdd6f4"></a>
+<a href="https://github.com/nife-foundation"><img alt="Nife Foundation" src="https://img.shields.io/badge/nife--foundation-007BFF?style=flat-square&logo=github&logoColor=white"></a>
+<a href="#"><img alt="Discord" src="https://img.shields.io/badge/%40snobbledobble-313244?style=flat-square&logo=discord&logoColor=cdd6f4"></a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=From+making+websites+to+making+full+fledged+apps;Robust+application+development+with+C%23;Always+busy+with+building+something+new;On+the+internet+chronically" alt="Typing SVG" />
+<br /><br />
 
-<br />
+<img alt="Dauphin de Moulin" src="assets/banner_img.png" width="100%">
 
-## About Me
-
-I'm a student developer from Belgium passionate about building efficient, fast, and scalable applications. My main focus is low-level systems programming with **Rust** and robust application development with **C#**.
-
-Currently working on personal and academic projects <br />
-Always learning more about systems-level design and performance <br />
-Reach me through the links below
+</div>
 
 <br />
 
-## Technical Stack
-
-**Languages**
-
-<a href="https://github.com/DauphinDM/nife">
-  <img src="https://img.shields.io/badge/nife-007BFF.svg?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MCA1MCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTAgMlEwIDAgMiAwSDE0VjEzTDI3IDBIMzZMNTAgMTRWNDhRNTAgNTAgNDggNTBIMzZWMTRIMTRWNTBIMlEwIDUwIDAgNDhWMjdMMTMgMTRIMFoiLz48L3N2Zz4g" alt="nife" />
-</a>
-
-<img src="https://img.shields.io/badge/C%23-239120.svg?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
-<img src="https://img.shields.io/badge/Rust-000000.svg?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-<img src="https://img.shields.io/badge/HTML5-E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-1572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-<img src="https://img.shields.io/badge/JavaScript-323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript" />
-<img src="https://img.shields.io/badge/PHP-777BB4.svg?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-
-**Frameworks & Tools**
-
-<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC.svg?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="TailwindCSS" />
-<img src="https://img.shields.io/badge/Visual_Studio-5C2D91.svg?style=for-the-badge&logo=visualstudio&logoColor=white" alt="Visual Studio" />
-<img src="https://img.shields.io/badge/Visual_Studio_Code-0078D7.svg?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
-<img src="https://img.shields.io/badge/Git-F05032.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-
----
-
-## GitHub Statistics
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=DauphinDM&theme=dark&hide_border=true&hide_title=true" alt="GitHub Streak" width="97%" />
-
----
-
-## Featured Projects
-
-<a href="https://github.com/DauphinDM/nife">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=DauphinDM&repo=nife&theme=dark&hide_border=true" alt="nife" />
-</a>
-<a href="https://github.com/DauphinDM/arc-nife">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=DauphinDM&repo=arc-nife&theme=dark&hide_border=true" alt="arc-nife" />
-</a>
-<a href="https://github.com/DauphinDM/GoDAT">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=DauphinDM&repo=GoDAT&theme=dark&hide_border=true" alt="GoDAT" />
-</a>
-<a href="https://github.com/DauphinDM/snobble-Discord-Server-Bot">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=DauphinDM&repo=snobble-Discord-Server-Bot&theme=dark&hide_border=true" alt="snobble-Discord-Server-Bot" />
-</a>
-
----
-
-## Connect With Me
-
-<a href="https://github.com/DauphinDM">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<a href="#">
-  <img src="https://img.shields.io/badge/%40snobbledobble-24292F?style=for-the-badge&logo=discord&logoColor=white" alt="Other Platforms" />
-</a>
+Student developer from Belgium focused on low-level systems programming in **Rust** and application development in **C#**. Creator of the **Nife** programming language and maintainer of [nife-foundation](https://github.com/nife-foundation).
 
 <br />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=d4d4d4&height=100&section=footer" alt="Footer Banner" />
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/nife-foundation">nife-foundation</a></h3>
+      <p>Organization home for the Nife language ecosystem, tooling, and core packages.</p>
+      <a href="https://github.com/nife-foundation"><img alt="org" src="https://img.shields.io/badge/org-313244?style=flat-square&logo=github&logoColor=cdd6f4"></a>
+      <a href="https://github.com/DauphinDM/nife"><img alt="nife" src="https://img.shields.io/badge/nife-007BFF?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MCA1MCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTAgMlEwIDAgMiAwSDE0VjEzTDI3IDBIMzZMNTAgMTRWNDhRNTAgNTAgNDggNTBIMzZWMTRIMTRWNTBIMlEwIDUwIDAgNDhWMjdMMTMgMTRIMFoiLz48L3N2Zz4g"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/DauphinDM/arc-nife">arc-nife</a></h3>
+      <p>Companion project extending the Nife ecosystem with focused tooling and architecture.</p>
+      <a href="https://github.com/DauphinDM/arc-nife"><img alt="repo" src="https://img.shields.io/badge/code-313244?style=flat-square&logo=git&logoColor=cdd6f4"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/DauphinDM/GoDAT">GoDAT</a></h3>
+      <p>Utility and data tooling built for fast, structured handling and workflows.</p>
+      <a href="https://github.com/DauphinDM/GoDAT"><img alt="repo" src="https://img.shields.io/badge/code-313244?style=flat-square&logo=git&logoColor=cdd6f4"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/DauphinDM/snobble-Discord-Server-Bot">snobble-Discord-Server-Bot</a></h3>
+      <p>Custom Discord bot for server automation, moderation, and community utilities.</p>
+      <a href="https://github.com/DauphinDM/snobble-Discord-Server-Bot"><img alt="repo" src="https://img.shields.io/badge/code-313244?style=flat-square&logo=git&logoColor=cdd6f4"></a>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+
+<table>
+  <tr>
+    <td width="50%"><img alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=DauphinDM&show_icons=true&theme=catppuccin_mocha&hide_border=true&bg_color=11111b&title_color=89b4fa&text_color=cdd6f4" width="100%"></td>
+    <td width="50%"><img alt="Top languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=DauphinDM&layout=compact&langs_count=8&theme=catppuccin_mocha&hide_border=true&bg_color=11111b&title_color=89b4fa&text_color=cdd6f4" width="100%"></td>
+  </tr>
+</table>
+
+</div>
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=rust,cs,html,css,js,php&theme=dark" alt="Languages">
+
+<img src="https://skillicons.dev/icons?i=tailwind,vs,vscode,git&theme=dark" alt="Tools">
 
 </div>
