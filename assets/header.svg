@@ -1,0 +1,39 @@
+<svg width="1000" height="280" viewBox="0 0 1000 280" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    
+    <clipPath id="round">
+      <rect width="1000" height="280" rx="14" ry="14" />
+    </clipPath>
+
+    
+    <linearGradient id="overlay" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0d1117" stop-opacity="0.88" />
+      <stop offset="55%" stop-color="#0d1117" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0.25" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#round)">
+    
+    
+
+    
+    <rect width="1000" height="280" fill="url(#overlay)" />
+
+    
+    <rect width="1000" height="280" rx="14" ry="14" fill="none" stroke="#30363d" stroke-width="2" />
+
+    
+    <text x="56" y="138" font-family="Impact, &#39;Arial Black&#39;, &#39;Segoe UI&#39;, sans-serif" font-size="58" font-weight="900" letter-spacing="2" fill="#ffffff">
+      DAUPHIN DE MOULIN
+    </text>
+
+    
+    <rect x="56" y="156" width="130" height="4" rx="2" fill="#89b4fa" />
+
+    
+    <text x="56" y="190" font-family="&#39;Segoe UI&#39;, Arial, sans-serif" font-size="20" font-weight="500" fill="#cdd6f4">
+      Student Developer · Creator of Nife · Belgium
+    </text>
+  </g>
+</svg>
