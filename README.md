@@ -52,16 +52,18 @@ Creator of the **Nife** programming language and maintainer of [The Nife Foundat
   </tr>
 </table>
 
+</div>
+
 <div align="center">
 
-<p><sub><b>Languages</b></sub></p>
-<a href="https://github.com/nife-foundation/nife"><img src="assets/nife-skillicon-icon.svg" alt="Nife" width="40" height="40"></a>
-<img src="https://skillicons.dev/icons?i=rust,cs,html,css,js,php&theme=dark" alt="Languages" height="40">
+<h4>Languages</h4>
+<a href="https://github.com/nife-foundation/nife"><img src="assets/nife-skillicon-icon.svg" alt="Nife" width="48" height="48"></a>
+<img src="https://skillicons.dev/icons?i=rust,cs,html,css,js,php&theme=dark" alt="Languages" height="48">
 
-<br>
+<br />
 
-<p><sub><b>Tools & Styling</b></sub></p>
-<img src="https://skillicons.dev/icons?i=tailwind,visualstudio,vscode,git&theme=dark" alt="Tools" height="40">
-<a href="https://github.com/TibeDev/arc-editor"><img src="https://raw.githubusercontent.com/TibeDev/arc-editor/main/src-tauri/icons/icon.png" alt="Arc Editor" width="40" height="40"></a>
+<h4>Tools & Styling</h4>
+<img src="https://skillicons.dev/icons?i=tailwind,visualstudio,vscode,git&theme=dark" alt="Tools" height="48">
+<a href="https://github.com/TibeDev/arc-editor"><img src="https://raw.githubusercontent.com/TibeDev/arc-editor/main/src-tauri/icons/icon.png" alt="Arc Editor" width="48" height="48"></a>
 
 </div>
