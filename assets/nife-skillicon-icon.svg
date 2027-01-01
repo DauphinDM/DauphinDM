@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 256 256">
+  <defs>
+    
+    <linearGradient id="nife-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF" />
+      <stop offset="50%" stop-color="#00A3FF" />
+      <stop offset="100%" stop-color="#0057FF" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect width="256" height="256" rx="60" fill="#242938" />
+
+  
+  <g transform="translate(58, 58) scale(2.8)">
+    <path fill="url(#nife-grad)" d="M0 2Q0 0 2 0H14V13L27 0H36L50 14V48Q50 50 48 50H36V14H14V50H2Q0 50 0 48V27L13 14H0Z" />
+  </g>
+</svg>
